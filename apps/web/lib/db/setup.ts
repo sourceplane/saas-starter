@@ -89,7 +89,7 @@ async function getPostgresURL(): Promise<string> {
     return 'postgres://postgres:postgres@localhost:54322/postgres';
   } else {
     console.log(
-      'You can find Postgres databases at: https://vercel.com/marketplace?category=databases'
+      'Use the connection string of any Postgres database.'
     );
     return await question('Enter your POSTGRES_URL: ');
   }
